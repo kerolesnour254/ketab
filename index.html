@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطبخك مصدر دخلك | كتاب مشروع الكيك والحلويات من البيت</title>
+<meta name="description" content="كتاب عملي: وصفات الكيك والحلويات اللي الناس بتدور عليها + إزاي تحسب تكلفتها وتسعّرها وتبيعها من البيت.">
+<meta property="og:title" content="مطبخك مصدر دخلك">
+<meta property="og:description" content="ابدأ مشروع كيك وحلويات من بيتك: وصفات + تسعير + بيع.">
+<meta name="theme-color" content="#b5472b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2a1a14;--clay:#b5472b;--clay-d:#8f3520;--cream:#fbf3e8;--sand:#f3e4cf;--leaf:#2f6b4f;--mute:#7a6558;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;font-size:17px;padding-bottom:84px}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+.bar{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:8px 12px;font-weight:600}
+h1{font-size:34px;line-height:1.35;font-weight:900}
+h2{font-size:26px;line-height:1.4;font-weight:900;margin-bottom:14px;text-align:center}
+h1 em,h2 em{font-style:normal;color:var(--clay)}
+section{padding:42px 0}
+.alt{background:var(--sand)}
+.hero{padding:30px 0 36px;text-align:center}
+.hero p.sub{color:var(--mute);margin:12px 0 20px;font-size:18px}
+.cover{width:210px;margin:6px auto 22px;aspect-ratio:3/4;border-radius:6px 14px 14px 6px;background:linear-gradient(150deg,#c9573a,#8f3520);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:18px;box-shadow:-10px 14px 28px rgba(42,26,20,.35),inset 8px 0 0 rgba(0,0,0,.18);transform:rotate(-3deg)}
+.cover b{font-size:30px;line-height:1.25;font-weight:900}
+.cover span{font-size:13px;margin-top:10px;opacity:.9}
+.cover i{font-style:normal;font-size:40px;margin-bottom:8px}
+.btn{display:block;width:100%;text-align:center;background:var(--clay);color:#fff;border:0;border-radius:var(--r);padding:16px 18px;font:800 19px 'Cairo',sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 var(--clay-d);transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--clay-d)}
+.trust{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:16px;font-size:14px;color:var(--mute);font-weight:600}
+.card{background:#fff;border-radius:var(--r);padding:18px;margin-bottom:12px;box-shadow:0 2px 10px rgba(42,26,20,.06)}
+.card h3{font-size:19px;margin-bottom:4px}
+.card p{color:var(--mute);font-size:16px}
+.chk{list-style:none}
+.chk li{padding:9px 34px 9px 0;position:relative;border-bottom:1px dashed #e3cfb6}
+.chk li:last-child{border:0}
+.chk li:before{content:"✓";position:absolute;right:0;top:9px;width:24px;height:24px;border-radius:50%;background:var(--leaf);color:#fff;font-size:14px;display:grid;place-items:center;font-weight:800}
+.tag{display:inline-block;background:var(--clay);color:#fff;border-radius:99px;padding:2px 12px;font-size:13px;font-weight:700;margin-bottom:8px}
+.steps{counter-reset:s}
+.steps .card{position:relative;padding-right:62px}
+.steps .card:before{counter-increment:s;content:counter(s);position:absolute;right:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800}
+.price{background:#fff;border:3px solid var(--clay);border-radius:24px;padding:24px 18px;text-align:center}
+.old{color:var(--mute);text-decoration:line-through;font-size:22px}
+.now{font-size:56px;font-weight:900;color:var(--clay);line-height:1.1}
+.now small{font-size:22px}
+.price ul{list-style:none;text-align:right;margin:16px 0}
+.price li{padding:5px 0}
+.price li:before{content:"🎁 ";}
+details{background:#fff;border-radius:14px;padding:14px 16px;margin-bottom:10px;box-shadow:0 2px 10px rgba(42,26,20,.05)}
+summary{font-weight:800;cursor:pointer}
+details p{margin-top:8px;color:var(--mute);font-size:16px}
+form{background:#fff;border-radius:24px;padding:22px 18px;box-shadow:0 8px 30px rgba(42,26,20,.12)}
+label{display:block;font-weight:700;margin:12px 0 6px}
+input,select{width:100%;padding:14px;border:2px solid #e3cfb6;border-radius:12px;font:600 17px 'Cairo',sans-serif;background:var(--cream);color:var(--ink)}
+input:focus,select:focus{outline:0;border-color:var(--clay)}
+.err{color:#b00020;font-size:14px;min-height:20px;margin-top:4px;font-weight:600}
+.sum{display:flex;justify-content:space-between;margin:16px 0 12px;font-weight:800;font-size:19px}
+.note{font-size:13px;color:var(--mute);text-align:center;margin-top:12px}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;box-shadow:0 -4px 20px rgba(0,0,0,.14);padding:10px 14px;z-index:9;display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .3s}
+.sticky.show{transform:none}
+.sticky .p{font-weight:900;line-height:1.2;white-space:nowrap}
+.sticky .p s{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.sticky .btn{padding:12px;font-size:17px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:26px 18px}
+</style>
+</head>
+<body>
+
+<div class="bar">🔥 سعر الإطلاق: 500 جنيه بدل 900 — لفترة محدودة</div>
+
+<header class="hero"><div class="wrap">
+  <div class="cover"><i>🍰</i><b>مطبخك<br>مصدر دخلك</b><span>كيك وحلويات من البيت: وصفات + تسعير + بيع</span></div>
+  <h1>اتعلّمي <em>الكيك والحلويات</em> وابدئي تبيعي منها من بيتك</h1>
+  <p class="sub">كتاب عملي بيمشّيكي خطوة بخطوة: تعملي إيه، تحسبي تكلفته إزاي، تسعّريه بكام، وتلاقي زباينك فين.</p>
+  <a href="#order" class="btn" data-cta>اطلبي نسختك دلوقتي — 500 ج.م</a>
+  <div class="trust"><span>✅ تسليم فوري على واتساب</span><span>💳 فودافون كاش / إنستا باي</span><span>🇪🇬 مناسب للسوق المصري</span></div>
+</div></header>
+
+<section class="alt"><div class="wrap">
+  <h2>لو بتقولي واحدة من الجمل دي… <em>الكتاب ده ليكي</em></h2>
+  <div class="card"><h3>«بعمل كيك حلو بس مش عارفة أبيعه بكام»</h3><p>التسعير الغلط بيخلّي الشغل يمشي بخسارة من غير ما تحسّي.</p></div>
+  <div class="card"><h3>«نفسي أبدأ بس مش عارفة منين»</h3><p>هتلاقي خطوات البداية مرتبة، من أول الخامات لحد أول أوردر.</p></div>
+  <div class="card"><h3>«بتفرّج على الوصفات على يوتيوب وبتلخبط»</h3><p>وصفات مجرّبة بمقادير واضحة بالجرام والكوب، من غير لفّ.</p></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>إيه اللي جوّه الكتاب؟</h2>
+  <div class="card"><span class="tag">الجزء الأول</span><h3>الوصفات اللي الناس بتدوّر عليها</h3>
+    <ul class="chk"><li>الكيك الأساسي بأنواعه وأسرار الإسفنجة الطرية</li><li>الكب كيك وتزيينه</li><li>التشيز كيك</li><li>الدريم كيك</li><li>البان كيك والحلويات السريعة</li></ul></div>
+  <div class="card"><span class="tag">الجزء الثاني</span><h3>حلويات المواسم</h3>
+    <ul class="chk"><li>رمضان والعيد: كحك وبسكويت وبيتي فور</li><li>حلويات المولد</li><li>تقسيم الكمية عشان تلبّي أوردرات الموسم</li></ul></div>
+  <div class="card"><span class="tag">الجزء الثالث</span><h3>الشغل نفسه: تسعير وبيع</h3>
+    <ul class="chk"><li>إزاي تحسبي تكلفة كل منتج بدقة</li><li>معادلة السعر اللي تضمن لك هامش ربح</li><li>تصوير المنتج بالموبايل</li><li>البيع على فيسبوك وواتساب وأول 10 زباين</li><li>التغليف وطريقة التوصيل</li></ul></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>هدايا مع الكتاب 🎁</h2>
+  <div class="card"><h3>شيت حساب التكلفة والسعر</h3><p>بتكتبي أسعار الخامات وهو يطلّعلك سعر البيع.</p></div>
+  <div class="card"><h3>ملصقات تغليف جاهزة للطباعة</h3><p>عشان منتجك يبان محترف من أول أوردر.</p></div>
+  <div class="card"><h3>جروب واتساب للدعم</h3><p>اسألي في أي وقفة وإحنا نرد عليكي.</p></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>هتبدأي إزاي؟ في <em>4 خطوات</em></h2>
+  <div class="steps">
+    <div class="card"><h3>اطلبي الكتاب</h3><p>املي بياناتك تحت وهتتحوّلي على واتساب.</p></div>
+    <div class="card"><h3>استلمي النسخة</h3><p>بتوصلك PDF على موبايلك بعد تأكيد الدفع.</p></div>
+    <div class="card"><h3>جرّبي أول وصفة</h3><p>ابدئي بالكيك الأساسي وطبّقي بالمقادير.</p></div>
+    <div class="card"><h3>سعّري وبيعي</h3><p>استخدمي شيت التكلفة وابدئي من معارفك.</p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>العرض</h2>
+  <div class="price">
+    <div class="old">900 ج.م</div>
+    <div class="now">500 <small>ج.م</small></div>
+    <p style="color:var(--mute);font-weight:600">دفعة واحدة، من غير اشتراكات</p>
+    <ul>
+      <li>كتاب «مطبخك مصدر دخلك» PDF</li>
+      <li>شيت حساب التكلفة والسعر</li>
+      <li>ملصقات التغليف</li>
+      <li>جروب الدعم على واتساب</li>
+    </ul>
+    <a href="#order" class="btn" data-cta>اطلبي دلوقتي</a>
+  </div>
+  <p class="note">النتائج بتختلف من شخص لشخص حسب المجهود والمنطقة. الكتاب بيعلّمك الطريقة ومش بيضمن مبلغ معيّن.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>أسئلة بتتسأل كتير</h2>
+  <details><summary>أنا مبتدئة خالص، ينفع؟</summary><p>أيوه. الوصفات متقسمة من السهل للأصعب، وكل وصفة فيها مقادير وخطوات واضحة.</p></details>
+  <details><summary>الكتاب PDF ولا مطبوع؟</summary><p>PDF بيوصلك على واتساب. تقدري تطبعيه أو تفتحيه من الموبايل في المطبخ.</p></details>
+  <details><summary>هدفع إزاي؟</summary><p>بفودافون كاش أو إنستا باي. بعد ما تطلبي هنبعتلك التفاصيل على واتساب.</p></details>
+  <details><summary>لو الكتاب مش مناسب ليّا؟</summary><p>كلمينا على واتساب في خلال 14 يوم ونتصرف معاكي.</p></details>
+  <details><summary>محتاجة معدات غالية؟</summary><p>لأ. فرن البيت وأدوات المطبخ المعتادة تكفي للبداية، وفي الكتاب قايمة بالأدوات.</p></details>
+</div></section>
+
+<section class="alt" id="order"><div class="wrap">
+  <h2>اطلبي نسختك <em>دلوقتي</em></h2>
+  <form id="f" novalidate>
+    <label for="n">اسمك</label>
+    <input id="n" name="n" autocomplete="name" placeholder="الاسم بالكامل">
+    <div class="err" id="en"></div>
+    <label for="p">رقم الموبايل (واتساب)</label>
+    <input id="p" name="p" type="tel" inputmode="numeric" autocomplete="tel" placeholder="01XXXXXXXXX" maxlength="11">
+    <div class="err" id="ep"></div>
+    <label for="m">طريقة الدفع</label>
+    <select id="m"><option>فودافون كاش</option><option>إنستا باي</option></select>
+    <div class="sum"><span>الإجمالي</span><span>500 ج.م</span></div>
+    <button class="btn" type="submit">أكّدي الطلب على واتساب</button>
+    <p class="note">هتتحوّلي على واتساب بالرسالة جاهزة. بياناتك مبتتخزنش على الموقع.</p>
+  </form>
+</div></section>
+
+<footer>© 2026 مطبخك مصدر دخلك · جميع الحقوق محفوظة</footer>
+
+<div class="sticky" id="sticky"><div class="p"><s>900 ج.م</s>500 ج.م</div><a href="#order" class="btn">اطلبي نسختك</a></div>
+
+<script>
+// ضع رقمك هنا بصيغة دولية بدون + (مثال: 201012345678)
+var WHATSAPP_NUMBER = "201000000000";
+
+var s=document.getElementById('sticky'),o=document.getElementById('order');
+function chk(){var y=window.scrollY,top=o.getBoundingClientRect().top;s.classList.toggle('show',y>500&&top>window.innerHeight*0.6||(y>500&&top<-o.offsetHeight))}
+window.addEventListener('scroll',chk,{passive:true});chk();
+
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value.trim(),
+      p=document.getElementById('p').value.trim().replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)}),
+      m=document.getElementById('m').value,ok=true;
+  document.getElementById('en').textContent='';document.getElementById('ep').textContent='';
+  if(n.length<3){document.getElementById('en').textContent='اكتبي اسمك من فضلك';ok=false}
+  if(!/^01[0125]\d{8}$/.test(p)){document.getElementById('ep').textContent='اكتبي رقم موبايل مصري صحيح (11 رقم)';ok=false}
+  if(!ok)return;
+  var t='أهلاً، عايزة أطلب كتاب «مطبخك مصدر دخلك» بسعر 500 جنيه.\nالاسم: '+n+'\nالموبايل: '+p+'\nالدفع: '+m;
+  window.location.href='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(t);
+});
+</script>
+</body>
+</html>
